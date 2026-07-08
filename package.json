@@ -1,0 +1,15 @@
+{
+  "name": "rescue-report",
+  "version": "1.0.0",
+  "description": "Generate a RESCUE.md — the standard post-rescue report for Smith jobs",
+  "bin": {
+    "rescue-report": "./scripts/generate.js"
+  },
+  "keywords": ["smith", "rescue", "changelog", "ai", "report"],
+  "license": "CC-BY-4.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aismiths/rescue-report"
+  },
+  "homepage": "https://github.com/aismiths/rescue-report#readme"
+}
